@@ -52,30 +52,39 @@ function MainPage() {
   );
 
   return (
-    <div>
-      <h1>Users</h1>
-      <button onClick={handleLogout}>Logout</button>
+    <div className="page">
+      <header className="header">
+        <h1>Users</h1>
+        <button className="btn btn-secondary" onClick={handleLogout}>
+          Logout
+        </button>
+      </header>
 
-      <label htmlFor="search">Search users</label>
-      <input
-        id="search"
-        type="text"
-        placeholder="Search by name or email"
-        value={search}
-        onChange={(e) => setSearch(e.target.value)}
-      />
+      <div className="search">
+        <label htmlFor="search">Search users</label>
+        <input
+          id="search"
+          className="input"
+          type="text"
+          placeholder="Search by name or email"
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+        />
+      </div>
 
-      {loading && <p>Loading users...</p>}
+      {loading && <p className="status">Loading users...</p>}
 
       {!loading && error && (
-        <div>
-          <p>{error}</p>
-          <button onClick={handleRetry}>Retry</button>
+        <div className="error-box">
+          <p className="error">{error}</p>
+          <button className="btn" onClick={handleRetry}>
+            Retry
+          </button>
         </div>
       )}
 
       {!loading && !error && filteredUsers.length === 0 && (
-        <p>No users found</p>
+        <p className="status">No users found</p>
       )}
 
       {!loading && !error && filteredUsers.length > 0 && (

@@ -35,19 +35,25 @@ function LoginPage() {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <h1>Login</h1>
-      <label htmlFor="phone">Phone number</label>
-      <input
-        id="phone"
-        type="tel"
-        placeholder="+254712345678"
-        value={phone}
-        onChange={(e) => setPhone(e.target.value)}
-      />
-      {error && <p>{error}</p>}
-      <button type="submit">Login</button>
-    </form>
+    <div className="login-page">
+      <form className="login-card" onSubmit={handleSubmit}>
+        <h1>Login</h1>
+        <p className="subtitle">Use the test number +254712345678</p>
+        <label htmlFor="phone">Phone number</label>
+        <input
+          id="phone"
+          className="input"
+          type="tel"
+          placeholder="+254712345678"
+          value={phone}
+          onChange={(e) => setPhone(e.target.value)}
+        />
+        {error && <p className="error">{error}</p>}
+        <button className="btn" type="submit">
+          Login
+        </button>
+      </form>
+    </div>
   );
 }
 
