@@ -80,4 +80,4 @@ function DetailPage() {
   );
 }
 
-export default DetailPage;
+export default DetailPage;                                  
