@@ -3,7 +3,7 @@
 A small React app built for the youbloom React Developer Intern technical task.
 It has a phone number login, a searchable list of users from a public API, and a detail page for each user.
 
-**Live demo:** _coming soon_
+**Live demo:** https://youbloom-react-demo.vercel.app
 **Test login number:** `+254712345678`
 
 ## Features
